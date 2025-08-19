@@ -1,5 +1,5 @@
 # Shop Recommendation
-Repository ini adalah shop recommendation yang digunakan untuk Bootcamp pada dibimbing.  
+Repository ini adalah shop recommendation yang digunakan untuk Bootcamp pada dibimbing dan di tambahkan common information.  
 # Prerequisite
 Install library berikut:
 ```bash
